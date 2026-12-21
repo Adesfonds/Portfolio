@@ -15,8 +15,11 @@
     </div>
 
     <div class="widget-right">
-    <form action="formation.php" method="get">
-        <button type="submit" class="btn">Formation/Certification</button>
+    <form action="formation_certif/formation.php" method="get">
+        <button type="submit" class="btn">Formation</button>
+    </form>
+    <form action="formation_certif/certif.php" method="get">
+        <button type="submit" class="btn">Certification</button>
     </form>
     <form action="exp_pro.php" method="get">
         <button type="submit" class="btn">Expérience Professionnel</button>
@@ -27,9 +30,7 @@
     <form action="projet.php" method="get">
         <button type="submit" class="btn">Mes projets</button>
     </form>
-    <form action="contact.php" method="get">
-        <button type="submit" class="btn">Contact</button>
-    </form>
+
     </div>
 </div>
 
