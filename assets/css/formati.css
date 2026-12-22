@@ -1,0 +1,17 @@
+.photo-widget {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 5px; 
+}
+
+.photo-card {
+  margin: 0;
+}
+
+.photo-card img {
+  width: 60%;
+  aspect-ratio: 3 / 2; 
+  object-fit: cover;
+  display: block; 
+
+}
